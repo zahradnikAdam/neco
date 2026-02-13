@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="cs" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Farnost sv. Michaela – moderní web s informacemi o bohoslužbách, aktualitách a životě farnosti."
+    />
+    <title>Farnost sv. Michaela</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Přeskočit na obsah</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a href="#top" class="logo" aria-label="Domů">
+          <span class="logo-mark">✢</span>
+          <span>Farnost sv. Michaela</span>
+        </a>
+
+        <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Otevřít navigaci</span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Hlavní navigace">
+          <a href="#uvod">Úvod</a>
+          <a href="#farnost">Farnost</a>
+          <a href="#bohosluzby">Bohoslužby</a>
+          <a href="#aktuality">Aktuality</a>
+          <a href="#galerie">Fotogalerie</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <button class="theme-toggle" aria-label="Přepnout tmavý režim" title="Přepnout režim">
+          <span class="theme-icon" aria-hidden="true">☀︎</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="uvod" class="hero reveal">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Vítejte ve farnosti</p>
+            <h1>Místo ticha, víry a setkávání</h1>
+            <p>
+              Objevte život naší farnosti – bohoslužby, duchovní program, komunitní akce i prostor
+              pro osobní zastavení.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#bohosluzby">Nejbližší bohoslužby</a>
+              <a class="btn btn-ghost" href="#aktuality">Co je nového</a>
+            </div>
+          </div>
+
+          <figure class="hero-image card">
+            <img
+              src="assets/images/church-main.svg"
+              alt="Kostel sv. Michaela při západu slunce"
+              loading="lazy"
+            />
+            <figcaption>
+              Nahraďte vlastním snímkem kostela v <code>assets/images/church-main.svg</code>.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="farnost" class="section reveal">
+        <div class="container two-col">
+          <article class="card">
+            <h2>O farnosti</h2>
+            <p>
+              Farnost sv. Michaela je otevřené společenství lidí všech generací. Vedle liturgie
+              nabízíme katechezi, setkávání rodin, podporu seniorům i prostor pro mládež.
+            </p>
+            <ul class="check-list">
+              <li>Pravidelná duchovní služba a zpovědní hodiny</li>
+              <li>Farní kavárna po nedělní mši</li>
+              <li>Dobrovolnické a charitativní aktivity</li>
+            </ul>
+          </article>
+          <article class="card stats">
+            <h3>Rychlý přehled</h3>
+            <div class="stats-grid">
+              <div><strong>1894</strong><span>Rok založení</span></div>
+              <div><strong>4</strong><span>Mše týdně</span></div>
+              <div><strong>25+</strong><span>Dobrovolníků</span></div>
+              <div><strong>12</strong><span>Akcí měsíčně</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="bohosluzby" class="section alt reveal">
+        <div class="container">
+          <div class="section-head">
+            <h2>Bohoslužby</h2>
+            <p>Aktuální rozpis bohoslužeb a duchovních setkání.</p>
+          </div>
+          <div class="service-grid">
+            <article class="card service-item">
+              <h3>Neděle</h3>
+              <p class="time">08:30 · 10:00</p>
+              <p>Mše svatá pro celou farnost.</p>
+            </article>
+            <article class="card service-item">
+              <h3>Středa</h3>
+              <p class="time">18:00</p>
+              <p>Večerní mše a následná adorace.</p>
+            </article>
+            <article class="card service-item">
+              <h3>Pátek</h3>
+              <p class="time">17:30</p>
+              <p>Modlitba křížové cesty a mše svatá.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="aktuality" class="section reveal">
+        <div class="container">
+          <div class="section-head">
+            <h2>Aktuality</h2>
+            <p>Přehled důležitých oznámení a připravovaných akcí.</p>
+          </div>
+          <div class="news-grid">
+            <article class="card news">
+              <p class="news-date">15. října</p>
+              <h3>Farní pouť</h3>
+              <p>V sobotu vyrážíme na poutní místo Svatý Hostýn. Přihlášky do středy na faře.</p>
+            </article>
+            <article class="card news">
+              <p class="news-date">22. října</p>
+              <h3>Benefiční koncert</h3>
+              <p>Koncert chrámového sboru na podporu oprav farního domu od 19:00.</p>
+            </article>
+            <article class="card news">
+              <p class="news-date">Každé úterý</p>
+              <h3>Setkání mládeže</h3>
+              <p>Společenství mládeže od 18:30 v komunitním centru u kostela.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="galerie" class="section alt reveal">
+        <div class="container">
+          <div class="section-head">
+            <h2>Fotogalerie</h2>
+            <p>Struktura připravená pro vaše fotografie z farního života.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="card gallery-item">
+              <img src="assets/images/gallery-1.svg" alt="Interiér kostela" loading="lazy" />
+            </figure>
+            <figure class="card gallery-item">
+              <img src="assets/images/gallery-2.svg" alt="Farní slavnost" loading="lazy" />
+            </figure>
+            <figure class="card gallery-item">
+              <img src="assets/images/gallery-3.svg" alt="Kostelní věž" loading="lazy" />
+            </figure>
+            <figure class="card gallery-item">
+              <img src="assets/images/gallery-4.svg" alt="Dětské setkání" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontakt" class="section reveal">
+        <div class="container two-col">
+          <article class="card">
+            <h2>Kontakty</h2>
+            <p><strong>Farnost sv. Michaela</strong><br />Kostelní 12, 120 00 Praha</p>
+            <p>
+              Telefon: <a href="tel:+420123456789">+420 123 456 789</a><br />
+              E-mail: <a href="mailto:fara@example.cz">fara@example.cz</a>
+            </p>
+            <p>Úřední hodiny: Po, St, Pá · 15:00–17:00</p>
+          </article>
+          <article class="card map-placeholder">
+            <h3>Mapa a dostupnost</h3>
+            <p>
+              Pro budoucí rozšíření vložte mapu (např. iframe) nebo interaktivní trasování k faře.
+            </p>
+            <div class="placeholder-box" aria-hidden="true">Prostor pro mapu</div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Farnost sv. Michaela</p>
+        <a href="#top">Zpět nahoru ↑</a>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

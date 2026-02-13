@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje Funkční Webová Stránka</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Vítej na mé webové stránce</h1>
+    <p>Jednoduchá, moderní a plně funkční stránka v HTML, CSS a JavaScriptu.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>To-Do seznam</h2>
+      <form id="todo-form">
+        <input id="todo-input" type="text" placeholder="Napiš úkol..." required />
+        <button type="submit">Přidat</button>
+      </form>
+      <ul id="todo-list"></ul>
+      <p id="empty-state">Zatím nemáš žádné úkoly.</p>
+    </section>
+
+    <section class="card">
+      <h2>Počasí nálady</h2>
+      <p>Vyber si svou dnešní náladu:</p>
+      <div class="moods" id="moods">
+        <button data-mood="😄">Skvěle</button>
+        <button data-mood="🙂">Dobře</button>
+        <button data-mood="😐">Tak napůl</button>
+        <button data-mood="😴">Unaveně</button>
+      </div>
+      <p id="mood-result">Ještě sis nevybral/a náladu.</p>
+    </section>
+
+    <section class="card">
+      <h2>Živý čas</h2>
+      <p>Aktuální čas: <strong id="clock">--:--:--</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Moje stránka</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
